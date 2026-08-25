@@ -25,12 +25,3 @@ pip install mysql-connector-python
 python3 main.py
 ```
 
-## Observação
-
-O código assume que a tabela já existe e que ela contém colunas semelhantes a:
-
-- `id`
-- `nome`
-- `preco`
-
-Se a sua tabela tiver nomes diferentes, ajuste os campos em `crud.py`.
